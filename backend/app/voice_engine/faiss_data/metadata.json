@@ -1,0 +1,9 @@
+[
+  {
+    "text": "# Place financial documents here for auto-ingestion.\n# Supported formats: PDF, TXT, DOCX, CSV, MD, JSON\n# Documents are automatically embedded and indexed at server startup.\n",
+    "source": "README.md",
+    "page": 0,
+    "chunk_index": 0,
+    "doc_id": "01452a91-4641-405b-8750-93978d0583a6"
+  }
+]

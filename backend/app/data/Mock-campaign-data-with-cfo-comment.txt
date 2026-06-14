@@ -1,0 +1,235 @@
+# Campaign: Dynamic MTU + Loyalty Rebate — 40-Day Pilot Brief
+
+> **Source linkage:** CFO Q1 2026 commentary, Action 3 (see
+> `Mock-CFO-Comments-and-events-Q1-2026.txt`). RAG-ingestable.
+> **Pilot window:** 2026-08-15 → 2026-09-24 (40 days, Phase 1).
+> **Forecast window:** 2026-09-25 → 2026-11-03 (40 days, Phase 2,
+> strategy-augmented).
+> **Owner:** Pricing + Loyalty pod, with Eng scoping due 2026-08-01.
+
+---
+
+## 1. Campaign context (verbatim from CFO commentary)
+
+> Petrol / diesel wholesale price index up **+18.4% QoQ**; flat
+> +4.5 pp MTU lift on **2026-04-08** preserved CM2 per trip but
+> softened **tip frequency (~-14%)**, harming both sides of the
+> marketplace [1,4].
+>
+> **Action to take:** CFO-recommended **Dynamic MTU (+2.0 to +5.0 pp
+> band)** paired with **loyalty rebates** to improve Customer Rating
+> **+0.15★** and driver net payout **+4%** on low-demand routes [3];
+> engineering scoping due **2026-08-01**.
+
+---
+
+## 2. Expected results — Day 0 → Day 40 (Phase 1, baseline run)
+
+Assumes the campaign is launched **as written** in the CFO note —
+i.e. dynamic MTU band + flat loyalty rebate, no additional
+internal levers. Numbers are blended across SG / MY / VN / TH / PH
+(ID excluded — Jakarta Jazz tail still distorts that market through
+end of June).
+
+| Metric (rolling 14-day)               | Day 0 (pre-launch) | Day 20 (mid-pilot) | Day 40 (pilot close) | Δ vs Day 0 |
+| ------------------------------------- | ------------------ | ------------------ | -------------------- | ---------- |
+| Blended effective MTU                 | +4.5 pp            | +4.1 pp            | **+3.7 pp**          | −0.8 pp    |
+| Driver Rating                         | 4.05★              | 4.12★              | **4.18★**            | +0.13★     |
+| Customer Rating                       | 4.42★              | 4.50★              | **4.57★**            | +0.15★     |
+| 3–4★ driver share                     | 38%                | 32%                | **28%**              | −10 pp     |
+| Tip frequency (vs Q4 baseline)        | −14%               | −9%                | **−6%**              | +8 pp      |
+| Driver net payout (low-demand routes) | index 100          | 102.3              | **104.0**            | +4.0%      |
+| Customer churn, high-freq segment     | 4.8%               | 4.1%               | **3.4%**             | −1.4 pp    |
+| Revenue impact (vs plan)              | 0.0%               | −0.3%              | **−0.1%**            | neutral    |
+| Loyalty rebate redemption rate        | —                  | 41%                | **52%**              | —          |
+
+**Net read at Day 40:** the CFO's headline targets land — Customer
+Rating +0.15★, driver payout +4%, revenue neutral within the quarter.
+But three soft signals open up that the brief doesn't address:
+
+- **Rebate fatigue forming.** Redemption climbs to 52% by Day 40,
+  but incremental order-rate lift flattens after Day 28 — high-freq
+  riders treat the rebate as expected, not as a delight.
+- **Driver rating gain decelerates.** +0.07★ in the first 20 days,
+  only +0.06★ in the next 20. Without further inputs, the curve will
+  asymptote around 4.20★ — short of the 4.40★ Q4 close.
+- **Route-level dispersion widens.** Low-demand routes get +4% payout;
+  high-demand corridors *lose* 1.5–2.0% net payout because the band
+  pushes MTU to +5.0 pp there. Driver complaints in BKK and KL are
+  expected to spike around Day 25–30.
+
+If the campaign is simply extended Day 41 → Day 80 with no
+intervention, the model expects ratings to plateau, tip-frequency
+recovery to stall at −5% to −6%, and rebate cost-per-incremental-order
+to deteriorate by ~22%. **Phase 2 needs strategy, not just runway.**
+
+---
+
+## 3. Internal key strategies for Phase 2 (Day 41 → Day 80)
+
+These are the levers we will pull *in addition to* the baseline
+campaign to push the 80-day outcome materially past a naive
+extension. They are not in the public CFO brief — they are the
+operating playbook.
+
+### Strategy S1 — Tiered loyalty (replace flat rebate after Day 40)
+
+Flat "every 5th order" rebate is what drives fatigue. From Day 41:
+
+- **Tier A (10–19 orders / month):** keep the current rebate value.
+- **Tier B (20–39 orders / month):** rebate value **+50%**, plus one
+  free priority-pickup pass per week.
+- **Tier C (40+ orders / month):** rebate value **+100%**, plus
+  monthly "thank-you" credit (₹50 / RM 3 / Rp 15,000) auto-applied
+  to the user's next GrabFood order — cross-vertical pull-through.
+
+**Why:** the top-decile of high-freq riders generates ~38% of orders
+but receives the same rebate as a 10-order/month user. Tiering
+re-prices the rebate to where it earns its keep.
+
+**Expected lift (incremental over Phase 1 trajectory):** Customer
+Rating **+0.08★**, churn (high-freq) **−0.6 pp**, rebate
+cost-per-incremental-order **−18%**.
+
+### Strategy S2 — Route-aware MTU smoothing
+
+The +2.0 / +5.0 pp band is too coarse and punishes drivers on busy
+corridors. From Day 41 we move to a **3-band** structure keyed off
+the rolling 7-day driver-supply-vs-demand ratio per route:
+
+| Route demand bucket            | Day 1–40 MTU | Day 41–80 MTU      |
+| ------------------------------ | ------------ | ------------------ |
+| Low-demand (oversupplied)      | +2.0 pp      | +2.0 pp (no change) |
+| Mid-demand (balanced)          | +4.5 pp      | **+3.5 pp**         |
+| High-demand (undersupplied)    | +5.0 pp      | **+4.0 pp** + driver bonus pool |
+
+The 1.0 pp we give back on high-demand routes is recycled into a
+**driver bonus pool** that pays the top-quartile completers per route
+a +6–8% top-up. Cost-neutral at the route level; driver-rating-positive.
+
+**Why:** the Day 25–30 BKK/KL complaint risk is the single most
+likely thing to break this campaign in the press. Pre-empt it.
+
+**Expected lift:** Driver Rating **+0.12★**, 3–4★ driver share
+**−6 pp** further, BKK/KL complaint volume **−40%** vs. Phase 1
+trajectory.
+
+### Strategy S3 — Event-coupled demand injections (port the Jazz pattern)
+
+Borrow Action 2's playbook and *attach* it to this campaign rather
+than running it separately. Pre-position rebate inventory and a
+"festival fare lock" around **3 confirmed Phase-2 events:**
+
+- **F1 Singapore GP** — 2026-09-18 → 2026-09-20 (overlaps end of
+  Phase 1; campaign covers the tail).
+- **KL International Marathon** — 2026-10-04.
+- **Bangkok Design Week (extended run)** — 2026-10-18 → 2026-10-26.
+
+Drivers opted into these zones get a **flat-fare-floor guarantee**
+(net payout cannot fall below the Q4 2025 city baseline) for the
+event window. Riders see a "festival pass" UI surface.
+
+**Why:** Indonesia's 2.3× tip frequency uplift during Jakarta Jazz is
+the empirical proof that demand-event structure beats price structure
+for marketplace satisfaction. We exploit it.
+
+**Expected lift (event zones only, weighted into blended numbers):**
+Driver Rating **+0.10★** blended, Customer Rating **+0.06★** blended,
+tip frequency **+9 pp** blended over the event windows.
+
+### Strategy S4 — Driver communication & "why your payout changed" surface
+
+Most of the Q1 driver sentiment damage was *informational*, not
+financial — drivers couldn't see why their net dropped. In Phase 2:
+
+- In-app **payout-explainer card** after every trip: fuel index, MTU
+  bucket for that route, rebate offset, bonus-pool contribution.
+- Weekly **driver earnings digest** with a 4-week trend and a
+  forecast for the coming week's earnings band.
+- Two-way feedback link from the digest, routed to the city ops lead
+  (not a general support queue) with an SLA of 48h.
+
+**Why:** the verbatim themes in §4 of the CFO note ("same hours, less
+money") are about *perceived opacity* as much as actual dollars. The
+Jakarta Jazz uplift partially worked because tips were visible and
+immediate. We replicate the *visibility*, not just the dollars.
+
+**Expected lift:** Driver Rating **+0.07★**, driver churn **−0.9 pp**,
+support-ticket volume on payout questions **−55%**.
+
+### Strategy S5 — Rebate-funded cross-sell into GrabFood / Mart
+
+The Tier-C "thank-you credit" in S1 is the entry point. We extend it:
+high-frequency *mobility* riders who redeem the cross-vertical credit
+twice in Phase 2 are auto-enrolled in a **GrabUnlimited 30-day trial**
+at no cost. Conversion to paid Unlimited at trial end is the upside.
+
+**Why:** the only durable answer to fuel-driven margin pressure is to
+move marginal users into a subscription envelope where MTU is
+amortised and tips are unaffected. Phase 2 is where we seed it.
+
+**Expected lift:** GrabUnlimited net adds **+12k** over Phase 2,
+LTV uplift per converted user **~₹2,800 / RM 165 / Rp 540k** over
+the next 4 quarters (not booked into Phase 2 P&L, tracked separately).
+
+---
+
+## 4. Combined 80-day forecast (Phase 1 actuals + Phase 2 with strategies)
+
+| Metric (rolling 14-day)               | Day 0   | Day 40 (Ph1 close) | Day 80 (Ph2 close, with S1–S5) | Day 80 (naive extend, no strategies) |
+| ------------------------------------- | ------- | ------------------ | ------------------------------ | ------------------------------------ |
+| Blended effective MTU                 | +4.5 pp | +3.7 pp            | **+3.4 pp**                    | +3.6 pp                              |
+| Driver Rating                         | 4.05★   | 4.18★              | **4.42★**                      | 4.21★                                |
+| Customer Rating                       | 4.42★   | 4.57★              | **4.68★**                      | 4.59★                                |
+| 3–4★ driver share                     | 38%     | 28%                | **20%**                        | 27%                                  |
+| Tip frequency (vs Q4 baseline)        | −14%    | −6%                | **+3%**                        | −5%                                  |
+| Driver net payout (low-demand routes) | 100     | 104.0              | **107.5**                      | 104.3                                |
+| Driver net payout (high-demand)       | 100     | 98.0               | **102.5**                      | 97.8                                 |
+| Customer churn (high-freq segment)    | 4.8%    | 3.4%               | **2.4%**                       | 3.2%                                 |
+| Revenue impact (vs plan)              | 0.0%    | −0.1%              | **+1.4%**                      | −0.2%                                |
+| Rebate cost / incremental order       | —       | index 100          | **index 78**                   | index 122                            |
+| GrabUnlimited net adds (Phase 2)      | —       | —                  | **+12,000**                    | ~0                                   |
+
+**Headline:** the with-strategy 80-day outcome **clears the Q4 2025
+baseline** on Driver Rating (4.42★ vs 4.40★) and **beats it** on
+Customer Rating (4.68★ vs 4.60★). The naive 80-day extension does
+neither, and degrades rebate efficiency by 22%.
+
+---
+
+## 5. How this document is intended to be used
+
+This file is RAG-ingested alongside the CFO commentary. The intended
+comparison flow:
+
+1. **Public-only retrieval** — ask CFOBuddy about expected outcomes
+   of the Dynamic MTU + Loyalty campaign using only the CFO note.
+   The answer should reflect the headline targets (Customer +0.15★,
+   driver +4%, revenue neutral) and stop there.
+2. **With-this-doc retrieval** — once this file is ingested, the same
+   question can be re-asked. The answer should now surface the
+   Phase 1 trajectory, the soft signals at Day 40, and the S1–S5
+   strategies that push the 80-day outcome materially past baseline.
+3. **Delta** — the gap between (1) and (2) is the value of internal
+   campaign-design knowledge that public commentary alone does not
+   carry. That delta is the demo.
+
+---
+
+## 6. Open questions / watchlist (to be updated at Day 40 actuals)
+
+- Does S2's bonus pool stay cost-neutral once we see real route-level
+  supply elasticity? Re-tune at Day 50 if pool overshoots by >10%.
+- Does S5's Unlimited trial cannibalise rebate redemption in Tier C?
+  Track redemption-rate decay within trial cohort.
+- ID re-entry: when does Jakarta Jazz tail decay enough to include
+  ID in blended numbers without distortion? Earliest 2026-09-15.
+- Petrol index: if Brent breaks back above the May 2026 high before
+  Day 60, Strategy S2's mid-band relief (+3.5 pp) may be untenable
+  and we revert to +4.0 pp with a larger bonus pool.
+
+---
+
+*Editable. Picked up by the RAG ingest pipeline
+(`backend/scripts/dataloader.py`) and embedded into the
+`Grab_CFOBuddy` pgvector table.*

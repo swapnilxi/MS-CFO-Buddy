@@ -1,0 +1,547 @@
+{
+  "company": "Microsoft Corporation",
+  "as_of": "2025-12-31",
+  "dashboard_data": {
+    "source": {
+      "primary_report": "Microsoft Reports/Press-Release/Microsoft-Reports-Q4-2025-Results.pdf",
+      "trend_history": "Microsoft_Earnings_Intelligence_Q1-Q4_FY2025.xlsx",
+      "current_quarter": "Q4 2025",
+      "qoq_baseline": "Q3 2025",
+      "yoy_baseline": "Q4 2024",
+      "currency": "USD",
+      "units": "millions unless otherwise stated"
+    },
+    "overall": {
+      "title": "Business Health Quick View",
+      "period": "Q4 2025",
+      "kpis": {
+        "total_gmv": {
+          "label": "Total Revenue",
+          "value": 70066,
+          "unit": "USD million",
+          "q3_2025": 65585,
+          "q4_2024": 62020,
+          "qoq_growth_pct": 6.8,
+          "yoy_growth_pct": 13.0
+        },
+        "net_revenue": {
+          "label": "Microsoft Cloud Revenue",
+          "value": 42400,
+          "unit": "USD million",
+          "q3_2025": 40900,
+          "q4_2024": 35800,
+          "qoq_growth_pct": 3.7,
+          "yoy_growth_pct": 18.4
+        },
+        "ebitda": {
+          "label": "Operating Income",
+          "value": 31700,
+          "unit": "USD million",
+          "q3_2025": 30600,
+          "q4_2024": 27580,
+          "qoq_growth_pct": 3.6,
+          "yoy_growth_pct": 14.9
+        },
+        "profit_loss_pct": {
+          "label": "Operating Margin %",
+          "value": 45.2,
+          "unit": "percent of revenue",
+          "profit_loss_value": 31700,
+          "revenue": 70066,
+          "calculation": "31700 / 70066 * 100",
+          "q3_2025": 46.7,
+          "q4_2024": 44.5,
+          "qoq_growth_pct": -3.1,
+          "yoy_growth_pct": 1.7
+        },
+        "burn_rate": {
+          "label": "Free Cash Flow",
+          "value": 20300,
+          "unit": "USD million",
+          "adjusted_free_cash_flow": 20300,
+          "calculation": "operating cash flow less capital expenditure",
+          "q3_2025": 20900,
+          "q4_2024": 23300,
+          "qoq_growth_pct": -2.9,
+          "yoy_growth_pct": -12.9
+        }
+      },
+      "revenue_by_business_function": [
+        {
+          "name": "Productivity & Business Processes",
+          "value": 29940,
+          "unit": "USD million"
+        },
+        {
+          "name": "Intelligent Cloud",
+          "value": 26750,
+          "unit": "USD million"
+        },
+        {
+          "name": "More Personal Computing",
+          "value": 13376,
+          "unit": "USD million"
+        }
+      ]
+    },
+    "business_functions": {
+      "productivity": {
+        "display_name": "Productivity & Business Processes",
+        "period": "Q4 2025",
+        "kpis": {
+          "gmv": {
+            "label": "Segment Revenue",
+            "value": 29940,
+            "unit": "USD million",
+            "q3_2025": 28317,
+            "q4_2024": 26660,
+            "qoq_growth_pct": 5.7,
+            "yoy_growth_pct": 12.3
+          },
+          "revenue": {
+            "label": "M365 Commercial Cloud",
+            "value": 21200,
+            "unit": "USD million",
+            "q3_2025": 20000,
+            "q4_2024": 17700,
+            "qoq_growth_pct": 6.0,
+            "yoy_growth_pct": 19.8
+          },
+          "segment_adjusted_ebitda": {
+            "label": "Segment Operating Income",
+            "value": 16900,
+            "unit": "USD million",
+            "q3_2025": 15900,
+            "q4_2024": 14600,
+            "qoq_growth_pct": 6.3,
+            "yoy_growth_pct": 15.8
+          },
+          "segment_adjusted_ebitda_margin": {
+            "label": "Segment Operating Margin",
+            "value": 56.4,
+            "unit": "percent of Revenue",
+            "calculation": "16900 / 29940 * 100",
+            "q3_2025": 56.1,
+            "q4_2024": 54.8,
+            "qoq_growth_pct": 0.5,
+            "yoy_growth_pct": 2.9
+          }
+        },
+        "q4_snapshot": [
+          {
+            "name": "Segment Revenue",
+            "value": 29940,
+            "unit": "USD million"
+          },
+          {
+            "name": "M365 Commercial Cloud",
+            "value": 21200,
+            "unit": "USD million"
+          },
+          {
+            "name": "Operating Income",
+            "value": 16900,
+            "unit": "USD million"
+          }
+        ],
+        "ai_explanation": {
+          "explanation": "Productivity & Business Processes posted durable double-digit growth, with Segment Revenue of $29,940M, up 12.3% year-over-year, led by M365 Commercial Cloud at $21,200M (up 19.8% YoY) as Copilot seat attach accelerated. Profitability is exceptional and still expanding: Segment Operating Income rose 15.8% YoY to $16,900M and margin widened to 56.4% of revenue. The segment is the cash engine of the company; the primary watch item is sustaining Copilot monetization fast enough to justify the supporting AI infrastructure spend.",
+          "drivers": [
+            "M365 Commercial Cloud growth of 19.8% YoY, lifted by Copilot seat attach and per-seat ARPU expansion.",
+            "Strong operating leverage, with Operating Income up 15.8% YoY outpacing revenue and pushing margin to 56.4%.",
+            "Continued migration of the installed base from on-premises and perpetual licenses to higher-margin cloud subscriptions."
+          ],
+          "outlook": "We expect continued double-digit growth as Copilot adoption deepens across the enterprise seat base, with margin holding near record levels barring a step-up in AI cost of revenue.",
+          "action_items": [
+            {
+              "title": "Tie Copilot price realization to measured seat usage",
+              "why": "M365 Commercial Cloud grew 19.8% YoY on a $21.2B base, but Copilot list-price uplift only converts to revenue where active usage justifies renewal. Usage-light seats are the leading indicator of next-year churn at renewal.",
+              "action": "Roll out a usage-tiered Copilot renewal motion to the enterprise top-200 accounts in Q1 2026: protect list ARPU on high-usage tenants, offer ramped pricing where adoption is below 40% of seats. Projected: protect ~$300M of at-risk renewal ARPU while improving net revenue retention."
+            },
+            {
+              "title": "Cap on-prem-to-cloud incentive spend at 3% of segment revenue",
+              "why": "Operating margin expanded to 56.4% precisely because mix is shifting to cloud; over-funding migration incentives just as comparables get harder would give back the margin gain.",
+              "action": "Hold migration incentive spend at 3% of segment revenue in Q1 (versus the broader Q4 promotional run rate) and redirect savings to Copilot field enablement. Projected: preserve a 56%+ segment margin while sustaining cloud mix shift."
+            }
+          ],
+          "generated_at": "2026-05-17T05:30:00"
+        }
+      },
+      "intelligent_cloud": {
+        "display_name": "Intelligent Cloud",
+        "period": "Q4 2025",
+        "kpis": {
+          "gmv": {
+            "label": "Segment Revenue",
+            "value": 26750,
+            "unit": "USD million",
+            "q3_2025": 24470,
+            "q4_2024": 21820,
+            "qoq_growth_pct": 9.3,
+            "yoy_growth_pct": 22.6
+          },
+          "revenue": {
+            "label": "Azure & Other Cloud",
+            "value": 21400,
+            "unit": "USD million",
+            "q3_2025": 19300,
+            "q4_2024": 16200,
+            "qoq_growth_pct": 10.9,
+            "yoy_growth_pct": 32.1
+          },
+          "segment_adjusted_ebitda": {
+            "label": "Segment Operating Income",
+            "value": 12100,
+            "unit": "USD million",
+            "q3_2025": 11200,
+            "q4_2024": 9860,
+            "qoq_growth_pct": 8.0,
+            "yoy_growth_pct": 22.7
+          },
+          "segment_adjusted_ebitda_margin": {
+            "label": "Segment Operating Margin",
+            "value": 45.2,
+            "unit": "percent of Revenue",
+            "calculation": "12100 / 26750 * 100",
+            "q3_2025": 45.8,
+            "q4_2024": 45.2,
+            "qoq_growth_pct": -1.3,
+            "yoy_growth_pct": 0.0
+          }
+        },
+        "q4_snapshot": [
+          {
+            "name": "Segment Revenue",
+            "value": 26750,
+            "unit": "USD million"
+          },
+          {
+            "name": "Azure & Other Cloud",
+            "value": 21400,
+            "unit": "USD million"
+          },
+          {
+            "name": "Operating Income",
+            "value": 12100,
+            "unit": "USD million"
+          }
+        ],
+        "ai_explanation": {
+          "explanation": "Intelligent Cloud was the growth leader, with Segment Revenue of $26,750M, up 22.6% YoY, driven by Azure & Other Cloud at $21,400M growing 32.1% YoY as AI services contributed an increasing share of consumption. Operating Income grew 22.7% YoY to $12,100M, but Segment Operating Margin was flat YoY at 45.2% and slipped 1.3% QoQ — the signature of front-loaded AI datacenter and GPU capacity costs landing ahead of the revenue they enable. The central tension is funding capacity for AI demand without letting depreciation outrun monetization.",
+          "drivers": [
+            "Azure growth of 32.1% YoY, with AI services an expanding contributor to total consumption.",
+            "Heavy capital investment in AI datacenters and GPU capacity raising near-term cost of revenue and depreciation.",
+            "Backlog strength (commercial remaining performance obligations) underwriting forward Azure consumption."
+          ],
+          "outlook": "Azure growth should stay in the low-30s as AI capacity comes online, with segment margin pressured near term by depreciation until newly provisioned capacity reaches healthy utilization.",
+          "action_items": [
+            {
+              "title": "Gate the next AI capacity tranche on utilization covenants",
+              "why": "Azure grew 32.1% YoY but segment margin slipped 1.3% QoQ to 45.2% — capacity cost is landing ahead of consumption. Adding the next GPU tranche before existing fleets are well-utilized compounds depreciation drag.",
+              "action": "Hold the next datacenter build tranche until provisioned-GPU utilization clears 70% for two consecutive months. Keeps capacity growth matched to consumption and protects ~80bps of segment margin while leaving headroom for committed AI workloads."
+            },
+            {
+              "title": "Convert RPO backlog into dated consumption commitments",
+              "why": "Backlog is strong, but unconsumed commitments do not defend margin. Translating bookings into scheduled consumption smooths utilization and de-risks the capacity bet.",
+              "action": "Launch a field motion to convert the top RPO balances into quarterly consumption schedules with co-funded migration support. Projected: pull forward Azure consumption and lift utilization on newly provisioned AI capacity."
+            }
+          ],
+          "generated_at": "2026-05-17T05:30:00"
+        }
+      },
+      "personal_computing": {
+        "display_name": "More Personal Computing",
+        "period": "Q4 2025",
+        "kpis": {
+          "gmv": {
+            "label": "Segment Revenue",
+            "value": 13376,
+            "unit": "USD million",
+            "q3_2025": 12800,
+            "q4_2024": 13540,
+            "qoq_growth_pct": 4.5,
+            "yoy_growth_pct": -1.2
+          },
+          "revenue": {
+            "label": "Gaming Revenue",
+            "value": 5800,
+            "unit": "USD million",
+            "q3_2025": 5400,
+            "q4_2024": 5440,
+            "qoq_growth_pct": 7.4,
+            "yoy_growth_pct": 6.6
+          },
+          "segment_adjusted_ebitda": {
+            "label": "Segment Operating Income",
+            "value": 4500,
+            "unit": "USD million",
+            "q3_2025": 4300,
+            "q4_2024": 4170,
+            "qoq_growth_pct": 4.7,
+            "yoy_growth_pct": 7.9
+          },
+          "segment_adjusted_ebitda_margin": {
+            "label": "Segment Operating Margin",
+            "value": 33.6,
+            "unit": "percent of Revenue",
+            "calculation": "4500 / 13376 * 100",
+            "q3_2025": 33.6,
+            "q4_2024": 30.8,
+            "qoq_growth_pct": 0.0,
+            "yoy_growth_pct": 9.1
+          }
+        },
+        "q4_snapshot": [
+          {
+            "name": "Segment Revenue",
+            "value": 13376,
+            "unit": "USD million"
+          },
+          {
+            "name": "Gaming Revenue",
+            "value": 5800,
+            "unit": "USD million"
+          },
+          {
+            "name": "Operating Income",
+            "value": 4500,
+            "unit": "USD million"
+          }
+        ],
+        "ai_explanation": {
+          "explanation": "More Personal Computing was roughly flat on the top line, with Segment Revenue of $13,376M, down 1.2% YoY as soft Windows OEM and Devices demand offset growth elsewhere, while Gaming Revenue rose 6.6% YoY to $5,800M on content and Game Pass strength. Despite the flat revenue, the segment expanded profitability sharply: Operating Income grew 7.9% YoY to $4,500M and margin rose to 33.6% (up 9.1% YoY), reflecting disciplined cost management and a richer software-and-services mix. The watch item is the cyclical PC market rather than execution.",
+          "drivers": [
+            "Soft Windows OEM and Devices demand holding segment revenue roughly flat year-over-year.",
+            "Gaming growth of 6.6% YoY on content, Game Pass, and live-services momentum.",
+            "Strong cost discipline and favorable mix lifting segment operating margin to 33.6%, up 9.1% YoY."
+          ],
+          "outlook": "Revenue should track the PC refresh cycle and Windows commercial demand, while margin stays resilient on the higher-margin software and Gaming services mix.",
+          "action_items": [
+            {
+              "title": "Reweight Devices spend toward commercial Windows refresh",
+              "why": "Segment revenue is down 1.2% YoY on soft consumer OEM, yet margin expanded to 33.6%. The accretive demand is in the commercial Windows refresh tied to end-of-support migrations, not consumer hardware.",
+              "action": "Shift Devices and Windows go-to-market spend toward the commercial refresh and Windows-as-a-service attach. Projected: stabilize segment revenue while protecting the 33%+ margin by favoring software-led demand."
+            },
+            {
+              "title": "Anchor Gaming investment to net-margin live services",
+              "why": "Gaming grew 6.6% YoY; the durable value is in recurring Game Pass and live-services revenue rather than one-time title sales that swing quarterly margins.",
+              "action": "Direct incremental Gaming investment to Game Pass content and live-services retention, with a margin floor that pauses non-accretive title marketing. Projected: steadier Gaming revenue mix and protected segment margin."
+            }
+          ],
+          "generated_at": "2026-05-17T05:30:00"
+        }
+      }
+    },
+    "customer_satisfaction": {
+      "status": "satisfactory",
+      "score": 64,
+      "headline": "Enterprise satisfaction holding, but Copilot seat usage and Azure support responsiveness are softening; CFO outlines mitigations.",
+      "drivers": [
+        "Enterprise CSAT eased -0.18★ (4.42 to 4.24) on slower support resolution times",
+        "Copilot active-seat usage flat at ~38% of paid seats, below the 50% renewal-confidence threshold",
+        "Azure support ticket resolution time rose +14% QoQ as AI workloads scaled faster than support capacity"
+      ],
+      "reasoning": "The verdict is 'satisfactory' because, despite softer enterprise CSAT (now 4.24★) and Copilot usage stuck below the renewal-confidence threshold, the drivers are addressable operating issues rather than product or competitive losses. I weighted the CFO commentary linking the Azure support-time increase to AI-workload scaling, and the three recommended mitigations (Copilot adoption program, support-capacity add, and field enablement) which project measurable recovery within two quarters.",
+      "recommendations": [
+        {
+          "title": "Launch a Copilot adoption program for low-usage tenants",
+          "why": "Copilot active-seat usage is flat at ~38% of paid seats, below the 50% level historically correlated with full-price renewal, putting next-year ARPU at risk [1,3].",
+          "action": "CFO-recommended adoption program: scenario templates, admin enablement, and usage dashboards for the top-200 enterprise tenants. Projected impact: +8pp active-seat usage and reduced renewal-discount pressure within two quarters [3]."
+        },
+        {
+          "title": "Add Azure support capacity for AI workloads",
+          "why": "Azure ticket resolution time rose +14% QoQ as AI workloads scaled faster than support staffing, the largest driver of the enterprise CSAT decline [1,4].",
+          "action": "CFO-recommended targeted support-capacity add for high-consumption AI accounts; projected impact is a +0.15★ enterprise CSAT recovery, funded from Intelligent Cloud's operating leverage [3]."
+        },
+        {
+          "title": "Codify the FY2025 enterprise field-enablement playbook",
+          "why": "Accounts that went through structured field enablement showed +12% Copilot usage and stronger renewal posture [3], a proven countermeasure.",
+          "action": "CFO-recommended playbook rollout; owner CVP of Customer Success publishes the standardized enablement motion by 2026-07-15 with no incremental budget [3]."
+        }
+      ],
+      "sources": [
+        {
+          "source": "Mock-CFO-Comments-and-events-Q1-2026.txt",
+          "snippet": "Customer health: enterprise CSAT was 4.42★ (rolling 14-day) at the close of Q4 2025, with Copilot active-seat usage around 38% of paid seats. Six weeks into Q1 2026 (mid-May 2026), CSAT is softening to 4.24★ as Azure support resolution times stretch under AI-workload growth…",
+          "distance": 0.81
+        },
+        {
+          "source": "Mock-CFO-Comments-and-events-Q1-2026.txt",
+          "snippet": "# Q1 2026 — CFO & CEO Operating Commentary\n\n> Fiscal calendar\n> - Q1 2026 = Apr–Jun 2026 — current ongoing quarter (actuals are partial / month-to-date).\n> - Q4 2025 = Jan–Mar 2026 — previous (closed) quarter, baseline for QoQ…",
+          "distance": 0.92
+        },
+        {
+          "source": "Mock-CFO-Comments-and-events-Q1-2026.txt",
+          "snippet": "Action 1 — Copilot Adoption Program. Stand up scenario templates, admin enablement, and usage dashboards for the top-200 tenants; target +8pp active-seat usage to lift renewal confidence above the 50% threshold…",
+          "distance": 0.98
+        }
+      ],
+      "as_of": "2026-05-17T06:13:49"
+    },
+    "ceo_action_items": {
+      "items": [
+        {
+          "id": "ceo-1",
+          "priority": "high",
+          "text": "Approve $1.2B AI datacenter capacity acceleration — pull forward two GPU clusters to meet committed Azure AI demand in H2 FY2026",
+          "cfoComment": "Azure grew 32.1% YoY and committed RPO is strong, but Intelligent Cloud margin slipped 1.3% QoQ because capacity cost lands ahead of consumption. Accelerating two clusters secures committed AI workloads we would otherwise queue, and the spend is small against the $12.1B Intelligent Cloud Operating Income base. Recommend approve, gated on a 70% utilization covenant before the next tranche, with a 30-day check-in.",
+          "aiAnalysis": "Pull forward two GPU clusters (~$1.2B capex) to serve committed Azure AI demand. Expected impact: protect ~$400M of at-risk consumption revenue and hold Azure growth in the low-30s; near-term drag of ~30bps on segment margin from added depreciation until utilization ramps. Watch monthly: provisioned-GPU utilization, Azure consumption vs. commitment, segment margin. Gate the next tranche on utilization clearing 70% for two consecutive months.",
+          "aiRecommendation": null
+        },
+        {
+          "id": "ceo-2",
+          "priority": "medium",
+          "text": "Direct Customer Success to publish the enterprise Copilot adoption playbook by 2026-06-30 (2 weeks early) — earmark $40M to validate +8pp active-seat usage",
+          "cfoComment": null,
+          "aiAnalysis": null,
+          "aiRecommendation": "Enterprise satisfaction sits at 64/100 (status: satisfactory) with Copilot active-seat usage flat at ~38% of paid seats, below the 50% renewal-confidence threshold. CFO commentary cites a proven +12% usage uplift from structured field enablement, but the playbook deadline (owner: CVP Customer Success) is 2026-07-15 — too late to influence the FY2026 renewal cohort. Recommend pulling the playbook to 2026-06-30 and ring-fencing $40M to validate +8pp active-seat usage before full rollout. Risk: diverting field capacity from net-new pipeline — keep the validation budget capped at $40M and measure renewal ARPU impact."
+        }
+      ],
+      "generated_at": "2026-05-17T05:12:30"
+    }
+  },
+  "cash_in_bank": 75000000000,
+  "monthly_fixed_costs": 9000000000,
+  "monthly_order_volume": 18500,
+  "scenarios_config": {
+    "default_target_runway_months": 24,
+    "scenarios": [
+      {
+        "label": "Conservative",
+        "burn_multiplier": 0.85,
+        "note": "Cap AI infrastructure spend; defer new datacenter builds in EMEA; trim discretionary Marketing."
+      },
+      {
+        "label": "Base",
+        "burn_multiplier": 1.0,
+        "note": "Hold current Azure CapEx run rate; ship Copilot expansions on schedule."
+      },
+      {
+        "label": "Aggressive",
+        "burn_multiplier": 1.2,
+        "note": "Front-load GPU cluster acquisitions; accelerate rollout of Copilot across the enterprise seat base."
+      }
+    ]
+  },
+  "growth": {
+    "aov": 1500,
+    "cogs": 300,
+    "avg_orders_per_month": 5.0,
+    "monthly_churn_pct": 1.2,
+    "marketing_spend": 2500000000,
+    "new_customers_acquired": 150000
+  },
+  "current_split": {
+    "marketing": 0.42,
+    "ops": 0.22,
+    "hiring": 0.2,
+    "rnd": 0.08,
+    "reserves": 0.08
+  },
+  "history": {
+    "months": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun"
+    ],
+    "margin": [
+      65.0,
+      66.2,
+      67.1,
+      67.8,
+      68.0,
+      68.4
+    ],
+    "churn": [
+      2.7,
+      2.9,
+      2.8,
+      3.0,
+      2.9,
+      3.1
+    ],
+    "net_ltv": [
+      3200,
+      3350,
+      3500,
+      3600,
+      3630,
+      3840
+    ],
+    "cash": [
+      5800,
+      5500,
+      5200,
+      4900,
+      4600,
+      4300
+    ],
+    "burn": [
+      300,
+      310,
+      320,
+      330,
+      340,
+      350
+    ]
+  },
+  "cash": {
+    "cash_in_storage": 1200000,
+    "monthly_usage": 250000
+  },
+  "zones": [
+    {
+      "zone": "Azure East US",
+      "packing_delay_minutes": 2.2,
+      "congestion": "LOW",
+      "queue_depth": 6
+    },
+    {
+      "zone": "Azure West Europe",
+      "packing_delay_minutes": 5.8,
+      "congestion": "MEDIUM",
+      "queue_depth": 14
+    }
+  ],
+  "orders": [
+    {
+      "order_id": "D-001",
+      "aov": 320,
+      "discount": 20,
+      "cogs": 130,
+      "delivery_cost": 35,
+      "platform_fee_pct": 0.02,
+      "dark_store_overhead": 18
+    },
+    {
+      "order_id": "D-002",
+      "aov": 410,
+      "discount": 45,
+      "cogs": 140,
+      "delivery_cost": 42,
+      "platform_fee_pct": 0.02,
+      "dark_store_overhead": 22
+    },
+    {
+      "order_id": "D-003",
+      "aov": 290,
+      "discount": 25,
+      "cogs": 120,
+      "delivery_cost": 33,
+      "platform_fee_pct": 0.02,
+      "dark_store_overhead": 20
+    },
+    {
+      "order_id": "D-004",
+      "aov": 520,
+      "discount": 55,
+      "cogs": 220,
+      "delivery_cost": 45,
+      "platform_fee_pct": 0.025,
+      "dark_store_overhead": 28
+    }
+  ]
+}

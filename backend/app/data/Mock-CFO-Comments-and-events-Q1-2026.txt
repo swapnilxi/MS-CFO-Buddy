@@ -1,0 +1,164 @@
+# Q1 2026 — CFO & CEO Operating Commentary
+
+> **Fiscal calendar**
+> - **Q1 2026** = Apr–Jun 2026 — current ongoing quarter (actuals are
+>   partial / month-to-date).
+> - **Q4 2025** = Jan–Mar 2026 — previous (closed) quarter, baseline for
+>   QoQ comparisons.
+> - Q2 = Jul–Sep, Q3 = Oct–Dec, Q4 = Jan–Mar of the named fiscal year.
+>
+> **Glossary**
+> - **MTU** = Mark-up per Trip Unit — the per-trip platform take-rate
+>   adjustment. When MTU rises, the platform's cut of each fare goes up:
+>   customers see a higher final price, drivers see a smaller net payout
+>   per trip.
+> - **Customer Rating** = rolling 14-day average of the rider's
+>   end-of-trip star rating (1.0–5.0).
+> - **Driver Rating** = rolling 14-day average of the driver-experience
+>   star rating, including in-app payout-satisfaction prompts.
+
+---
+
+## 1. CEO opening note
+
+> "The headline number for Q1 2026 is not revenue. It is satisfaction.
+> Driver ratings have moved the wrong way for the first time in six
+> quarters, and we are watching the early signal in customer churn
+> telemetry too. This is a fixable problem, but it cannot wait until Q2."
+> — *Anthony Tan, CEO*
+
+## 2. CFO commentary — Q4 2025 → Q1 2026 MTD
+
+We closed Q4 2025 (Jan–Mar 2026) with healthy unit economics: average
+MTU sat at **8.2%**, Driver Rating was 4.40★ (rolling 14-day), and
+Customer Rating was at a record 4.60★. Six weeks into Q1 2026 (i.e.
+mid-May 2026), both ratings are softening:
+
+| Metric (rolling 14-day)           | Q4 2025 close | Q1 2026 MTD | Δ        |
+| --------------------------------- | ------------- | ----------- | -------- |
+| Driver Rating (stars)             | 4.40          | 4.05        | **−0.35**|
+| Customer Rating (stars)           | 4.60          | 4.42        | **−0.18**|
+| % driver ratings in 3–4★          | 22%           | **38%**     | **+16 pp**|
+| Effective MTU (blended)           | 8.2%          | 12.7%       | +4.5 pp  |
+
+## 3. Root cause
+
+Petrol / diesel wholesale price index is up **+18.4% QoQ**, driven by
+geopolitical conflict in the Middle East and OPEC+ supply tightening
+through **Mar–May 2026**. To preserve contribution margin per trip,
+we lifted MTU by an average of **+4.5 pp** across SG, MY, VN, TH and
+PH on **2026-04-08** (week 2 of Q1 2026).
+
+The intended effect — preserving per-trip CM2 — is working: blended
+CM2 per trip is flat QoQ. The unintended effect is the satisfaction
+drop on both sides of the marketplace:
+
+- **Drivers** experience the MTU hike as a smaller payout per trip even
+  though the rider-facing fare is higher. Combined with the higher pump
+  price they pay out-of-pocket, their net hourly earnings are down ~6%
+  QoQ.
+- **Customers** see fares 4–7% higher than the Q4 average for the same
+  route. Tipping behaviour has softened (~−14% in tip frequency), which
+  compounds the driver-payout problem.
+
+## 4. Recent driver feedback (Q1 2026 verbatim themes)
+
+Sampled from 3,200 surveyed drivers, **2026-04-15 → 2026-05-30**:
+
+- "Same hours, less money in my pocket. Fuel keeps going up." *(SG, 412 mentions)*
+- "Riders are tipping less. They say the trip is already expensive." *(KL, 318 mentions)*
+- "I drive longer to break even now." *(BKK, 287 mentions)*
+- "I take less GrabFood orders because the payout doesn't cover the petrol." *(HCMC, 201 mentions)*
+
+## 5. Bright spot — Indonesia (Jakarta Jazz Festival)
+
+The **Jakarta International Java Jazz Festival** (running
+**2026-05-22 → 2026-06-07**, three venues across Jakarta) is producing
+a clear positive outlier:
+
+- **Driver tip frequency:** 2.3× the Q1 baseline for ID drivers.
+- **Per-trip net payout:** +24% vs. the ID Q1 average, despite the same MTU.
+- **Driver Rating (ID, MTD):** 4.55★ — up from 4.30 in April, the only
+  country above 4.4 this quarter.
+- **Customer Rating (ID, MTD):** 4.62★ — up 12% vs. Q4 close.
+
+International concert-goers tip in cash and via in-app at 3.1× the
+regional median, and pay willingly for premium / express delivery.
+This single event is masking the structural satisfaction problem in
+ID; once the festival closes on **2026-06-07** we expect ID metrics
+to revert toward the regional trend unless we replicate the demand
+pattern.
+
+## 6. CFO recommended actions (Q2 2026 — Jul–Sep 2026)
+
+### Action 1 — Targeted Fuel Reimbursement Pilot
+
+Reimburse active drivers in the 3 most-affected cities (BLR, JKT, KL)
+**₹300 / RM 18 / Rp 60,000 per active day** during peak-traffic hours
+(07:00–10:00 and 17:00–20:00 local). Pilot duration: **6 weeks**,
+starting **2026-07-15**.
+
+| Projected impact (pilot total)             | Value           |
+| ------------------------------------------ | --------------- |
+| Reimbursement cost                         | **₹4.2 Cr**     |
+| Driver churn reduction → re-acquisition savings | **₹3.1 Cr**     |
+| Net pilot cost                             | **₹1.1 Cr**     |
+| Driver Rating lift (pilot zones)           | **+0.25 ★**     |
+| MTU reduction made possible in pilot zones | from +4.5 pp → **+3.0 pp** |
+
+### Action 2 — Event-Driven Surge Playbook
+
+Codify the Jakarta Jazz pattern into a repeatable playbook: identify
+6 high-yield demand events for Q2 2026 (concerts, sports finals,
+conferences) across SG, MY, VN, ID, TH and pre-position incentives +
+premium / express tiers.
+
+| Projected impact (per event)             | Value           |
+| ---------------------------------------- | --------------- |
+| Revenue uplift                           | **+2.1% / quarter / 2 events** |
+| MTU pressure offset by high-tip volume   | **−0.8 pp effective** |
+| Driver earnings lift (event zones)       | **+18%**        |
+| Customer Rating in event zones           | **+0.20 ★**     |
+
+Owner: CMO publishes the Q2 event calendar by **2026-07-15**.
+
+### Action 3 — Dynamic MTU + Customer Loyalty Rebate
+
+Replace the flat +4.5 pp MTU with a **dynamic +2.0 to +5.0 pp** band
+keyed off route demand. Pair with a loyalty rebate: **₹15 / RM 1 /
+Rp 5,000 off every 5th order** for high-frequency riders (≥ 10
+orders / month).
+
+| Projected impact (full rollout)             | Value           |
+| ------------------------------------------- | --------------- |
+| Blended effective MTU                       | from +4.5 pp → **+3.7 pp** |
+| Customer Rating                             | **+0.15 ★**     |
+| Customer churn (high-frequency segment)     | **−1.4 pp**     |
+| Revenue impact                              | **neutral within 1 quarter** |
+| Driver per-trip net payout                  | **+4%** on low-demand routes |
+
+Owner: Engineering scoping due **2026-08-01**; phased rollout from
+**2026-08-15**.
+
+## 7. Decision asks
+
+1. Approve Action 1 (Fuel Pilot) for BLR / JKT / KL — budget ₹1.1 Cr net.
+2. Approve Action 2 (Event Playbook) — no incremental budget; comms + ops cost only.
+3. Approve Action 3 (Dynamic MTU + Loyalty Rebate) — eng scope by 2026-08-01.
+
+## 8. Watchlist (weekly review)
+
+- Petrol / diesel wholesale price index, by country
+- Driver Rating (rolling 14-day), by country, with 3–4★ share called out
+- Customer Rating (rolling 14-day), by country
+- Tip frequency and tip / trip, weekly
+- Effective MTU by route demand bucket
+- Indonesia event-driven uplift sustainability post-**2026-06-07**
+
+---
+
+*This document is editable. It is also picked up by the RAG ingest
+pipeline (see `backend/scripts/dataloader.py`) and embedded into the
+`Grab_CFOBuddy` pgvector table when placed under
+`backend/data/Grab Reports/` or uploaded through the `/upload`
+endpoint.*

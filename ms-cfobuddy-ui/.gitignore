@@ -1,0 +1,27 @@
+# Node / frontend ignores
+node_modules/
+/.vite
+/.cache
+/dist
+/build
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Lockfiles (optional to ignore)
+# package-lock.json
+# yarn.lock

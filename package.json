@@ -1,0 +1,14 @@
+{
+  "name": "grab-cfobuddy-agent",
+  "version": "1.0.0",
+  "description": "Standalone Grab CFO Buddy Agent with separated Frontend and Backend",
+  "scripts": {
+    "install:all": "npm install && cd grab-cfobuddy-ui && npm install && cd ../backend && python -m venv .venv && .venv\\Scripts\\pip install -r requirements.txt",
+    "dev": "concurrently \"npm run dev:fe\" \"npm run dev:be\"",
+    "dev:fe": "cd grab-cfobuddy-ui && npm run dev",
+    "dev:be": "cd backend && .venv\\Scripts\\python main.py"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
