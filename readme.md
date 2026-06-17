@@ -2,6 +2,9 @@
 
 An AI finance command center for **Microsoft Corporation** — a live executive workspace that combines a CEO/CFO dashboard, a multi-agent finance copilot, RAG over Microsoft financial reports, public vs. private document comparison, unit-economics simulation, observability logs, and optional voice interaction.Buddy turns scattered finance reports into an interactive command center that helps leadership move from *"what happened?"* to *"what should we do next?"*.
 
+Demo video: CFO Buddy Demo Youtube ( https://youtu.be/vs-ATVoJKZw?si=pcAlibMrYBBxdc7x )
+live link: https://ms-finance-grh2c7dcd7ekaydh.centralus-01.azurewebsites.net/
+
 ---
 
 ## What it does
